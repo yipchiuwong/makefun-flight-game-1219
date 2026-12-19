@@ -1,0 +1,3 @@
+# main.ts hand-in output (mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts): rebuilt on every run
+out/
+.DS_Store
